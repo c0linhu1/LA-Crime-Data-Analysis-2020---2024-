@@ -10,4 +10,5 @@ ENV/
 .env
 .DS_Store
 
-
+# csv file is too big to push onto github
+*.csv
